@@ -1,0 +1,9 @@
+{
+  "name": "Sample Institute of Technology",
+  "shortName": "SIT CourseMap",
+  "description": "Programs, syllabuses and course pages of Sample Institute of Technology.",
+  "logo": "logo.svg",
+  "themeColor": "#1e40af",
+  "timeZone": "Asia/Kolkata",
+  "sample": true
+}
